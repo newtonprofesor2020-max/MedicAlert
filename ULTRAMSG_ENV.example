@@ -1,0 +1,5 @@
+# Configurar en el servicio celery-worker del docker-compose.yml
+ULTRAMSG_ENABLED=true
+ULTRAMSG_INSTANCE_ID=instanceXXXX
+ULTRAMSG_TOKEN=TU_TOKEN_REAL
+ULTRAMSG_TO=51997051720

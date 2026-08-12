@@ -1,0 +1,11 @@
+{
+  "name": "MedGuardian",
+  "short_name": "MedGuardian",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#00897b",
+  "description": "Coordinación de medicación para familias y cuidadores.",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false
+}

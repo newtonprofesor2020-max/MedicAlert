@@ -1,0 +1,7 @@
+# Configuración de prueba para enviar alertas de MedicAlert por WhatsApp usando CallMeBot.
+# Copia estos valores a tu .env o agrégalos como variables de entorno del servicio celery-worker.
+
+CALLMEBOT_ENABLED=true
+CALLMEBOT_PHONE=+51999999999
+CALLMEBOT_APIKEY=123456
+CALLMEBOT_BASE_URL=https://api.callmebot.com/whatsapp.php

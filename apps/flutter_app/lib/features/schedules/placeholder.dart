@@ -1,0 +1,3 @@
+class SchedulesFeatureMarker {
+  const SchedulesFeatureMarker();
+}

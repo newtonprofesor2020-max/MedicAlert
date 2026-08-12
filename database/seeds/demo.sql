@@ -1,0 +1,1 @@
+-- El seed principal vive en backend/app/scripts/seed.py para asegurar idempotencia y compatibilidad con modelos de aplicación.

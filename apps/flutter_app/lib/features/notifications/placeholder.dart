@@ -1,0 +1,3 @@
+class NotificationsFeatureMarker {
+  const NotificationsFeatureMarker();
+}
